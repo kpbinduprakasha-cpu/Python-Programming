@@ -2,3 +2,4 @@ color_list = ["Red", "Orange", "Yellow", "Pink", "Green", "Blue", "Purple", "Bla
 # Write your code here
 n=int(input())
 print(color_list[n])
+print("end")
