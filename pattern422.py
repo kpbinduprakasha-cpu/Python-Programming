@@ -3,3 +3,4 @@ color_list = ["Red", "Orange", "Yellow", "Pink", "Green", "Blue", "Purple", "Bla
 n=int(input())
 print(color_list[n])
 print("end")
+print(color_list[::n])
